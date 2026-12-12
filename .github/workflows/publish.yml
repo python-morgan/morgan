@@ -33,6 +33,7 @@ jobs:
 
   # Every push to main and every tag publishes to TestPyPI.
   testpypi:
+    if: github.repository == 'python-morgan/morgan'
     needs: build
     runs-on: ubuntu-latest
     environment:
