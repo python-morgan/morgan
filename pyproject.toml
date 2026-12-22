@@ -47,7 +47,7 @@ classifiers = [
 test = ["pytest>=7.3.2"]
 lint = [
     "ruff~=0.17.6",
-    "mypy~=2.4.1",
+    "mypy~=2.5.0",
     "importlib-metadata", # required by mypy for all Python versions
 ]
 
